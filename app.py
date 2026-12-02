@@ -1,1 +1,1 @@
-print("rehearsal-ok")
+print("rehearsal-ok-2")
